@@ -36,18 +36,36 @@ markdown_extensions:
       permalink: true
 
 nav:
-  - Лабораторная №1:
+  - Лабораторная 1:
       - Lab1/index.md
       - Задание 1: Lab1/task1.md
       - Задание 2: Lab1/task2.md
       - Задание 3: Lab1/task3.md
       - Задание 4: Lab1/task4.md
       - Задание 5: Lab1/task5.md
-  - Лабораторная №2:
+  - Лабораторная 2:
       - Lab2/index.md
       - Users: Lab2/users.md
       - Tours: Lab2/tours.md
       - Reviews: Lab2/reviews.md
+  - Лабораторная 3:
+      - Lab3/index.md
+      - Архитектура: Lab3/architecture.md
+      - Модели данных: Lab3/models.md
+      - API: Lab3/api.md
+      - Авторизация: Lab3/auth.md
+      - Отчёты: Lab3/reports.md
+      - Запуск и проверка: Lab3/run.md
+  - Лабораторная 4:
+      - Lab4/index.md
+      - Архитектура: Lab4/architecture.md
+      - Авторизация: Lab4/auth.md
+      - Страницы: Lab4/pages.md
+      - Компоненты: Lab4/components.md
+      - Взаимодействие с API: Lab4/api.md
+      - Запуск: Lab4/run.md
+
+
 
 extra:
   generator: false
